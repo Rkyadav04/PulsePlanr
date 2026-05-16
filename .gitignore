@@ -11,10 +11,8 @@ env/
 
 # Django
 db.sqlite3
-/media
+media/
+staticfiles/
 
 # VS Code
 .vscode/
-
-# Mac
-.DS_Store
